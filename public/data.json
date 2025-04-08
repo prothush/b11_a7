@@ -1,0 +1,67 @@
+{
+    "auctionItems": [
+      {
+        "id": "1",
+        "title": "Gold-Plated Watch",
+        "description": "A luxurious gold-plated watch with a classic design. Perfect for any occasion, blending elegance and style.",
+        "currentBidPrice": 150.00,
+        "timeLeft": "12h 30m",
+        "bidsCount": 25,
+        "image": "https://example.com/images/gold_plated_watch.jpg"
+      },
+      {
+        "id": "2",
+        "title": "Silver Bracelet",
+        "description": "A stunning silver bracelet with intricate detailing, ideal for adding a touch of sophistication to your outfit.",
+        "currentBidPrice": 75.00,
+        "timeLeft": "8h 15m",
+        "bidsCount": 18,
+        "image": "https://example.com/images/silver_bracelet.jpg"
+      },
+      {
+        "id": "3",
+        "title": "Diamond Earrings",
+        "description": "Elegant diamond earrings that offer a timeless sparkle, perfect for special occasions.",
+        "currentBidPrice": 250.00,
+        "timeLeft": "4h 45m",
+        "bidsCount": 40,
+        "image": "https://example.com/images/diamond_earrings.jpg"
+      },
+      {
+        "id": "4",
+        "title": "Leather Handbag",
+        "description": "A stylish leather handbag, offering both functionality and fashion. High-quality craftsmanship and durability.",
+        "currentBidPrice": 120.00,
+        "timeLeft": "1d 2h",
+        "bidsCount": 30,
+        "image": "https://example.com/images/leather_handbag.jpg"
+      },
+      {
+        "id": "5",
+        "title": "Vintage Sunglasses",
+        "description": "Retro-inspired sunglasses with a unique design, perfect for making a bold fashion statement.",
+        "currentBidPrice": 85.00,
+        "timeLeft": "5h 10m",
+        "bidsCount": 15,
+        "image": "https://example.com/images/vintage_sunglasses.jpg"
+      },
+      {
+        "id": "6",
+        "title": "Gold Chain Necklace",
+        "description": "A classic gold chain necklace with a sleek and elegant look, ideal for both casual and formal settings.",
+        "currentBidPrice": 200.00,
+        "timeLeft": "2d 3h",
+        "bidsCount": 50,
+        "image": "https://example.com/images/gold_chain_necklace.jpg"
+      },
+      {
+        "id": "7",
+        "title": "Pearl Drop Earrings",
+        "description": "Beautiful pearl drop earrings, adding a refined touch of elegance to any outfit.",
+        "currentBidPrice": 110.00,
+        "timeLeft": "6h 20m",
+        "bidsCount": 28,
+        "image": "https://example.com/images/pearl_drop_earrings.jpg"
+      }
+    ]
+  }
