@@ -1,0 +1,19 @@
+import './App.css'
+import Banner from './Components/Banner/Banner'
+import Footer from './Components/Footer/Footer'
+import Header from './Components/Header/Header'
+import Main from './Components/Main/Main'
+
+function App() {
+
+  return (
+    <>
+      <Header></Header>
+      <Banner></Banner>
+      <Main></Main>
+      <Footer></Footer>
+    </>
+  )
+}
+
+export default App
