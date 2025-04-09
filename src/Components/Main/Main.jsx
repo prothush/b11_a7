@@ -96,7 +96,7 @@ const Main = ({products}) => {
                     {
                         bids.map(bid=>
                             <>
-                            <div className='flex gap-3 rounded-2xl m-2 border-b border-[#DCE5F3] py-3'>
+                            <div className='flex gap-3 rounded-2xl m-2 border-b border-[#DCE5F3] py-3 justify-between'>
                                 <div>
                                     <img className='w-20' src={bid.image} alt="" />
                                 </div>
