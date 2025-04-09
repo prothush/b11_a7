@@ -1,17 +1,35 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { MdFavorite } from "react-icons/md";
+import { ToastContainer, toast } from 'react-toastify';
 
 const Main = ({products}) => {  
 
    const [bids, setBids]= useState([])
    const [amount, setAmount]= useState(0);
 
+   const notify = () => toast("Item added to your favorite lists");
+   const removeNotify = () => toast("Item removed to your favorite lists");
+
     const bidHandle= (product)=>{
         setBids([...bids, product])
         const totalAmount= amount + product.currentBidPrice;
         setAmount(totalAmount);
+        notify();
 
     };
+
+    const isProductBid = (productId) =>{
+        return bids.find(bid=>bid.id === productId);    
+    }
+
+    const handleRemove= (id, price)=>{
+        const remainingBids= bids.filter(bid=> bid.id !== id);
+        setBids(remainingBids);
+        const totalAmount= amount - price;
+        setAmount(totalAmount);
+        removeNotify()
+                
+    }
 
     return (
         <div className='py-20 bg-[#ECEFF6]'>
@@ -57,7 +75,8 @@ const Main = ({products}) => {
                                 </td>
                                 <td>{product.timeLeft}</td>
                                 <th>
-                                <button onClick={()=>bidHandle(product)} className="btn btn-ghost btn-xs"><MdFavorite size={25} color='red'/></button>
+                                <button onClick={()=>bidHandle(product)} className="btn btn-ghost btn-xs" disabled={isProductBid(product.id)}><MdFavorite size={25} color={isProductBid(product.id)? "gray" : "red"}/></button>
+                                <ToastContainer />
                                 </th>
                             </tr>
                                 )
@@ -82,6 +101,9 @@ const Main = ({products}) => {
                                     <h2 className='font-bold'>{bid.title}</h2>
                                     <p>${bid.currentBidPrice}</p>
                                     <p>Bids: {bid.bidsCount}</p>
+                                </div>
+                                <div>
+                                    <button onClick={()=>handleRemove(bid.id, bid.currentBidPrice)} className='text-2xl cursor-pointer'>&times;</button>
                                 </div>
                             </div>
 
