@@ -4,7 +4,7 @@ const Header = () => {
     return (
         <div className="navbar bg-base-100 shadow-sm">
         <div className="navbar-start">
-          <a className="btn btn-ghost text-xl"><span className='text-[#003EA4]'>Auction</span><span className='text-[#FFD337]'>Gallery</span></a>
+          <a className="btn btn-ghost text-xl"><h2><span className='text-[#003EA4]'>Auction</span><span className='text-[#FFD337]'>Gallery</span></h2></a>
         </div>
         <div className="navbar-center hidden lg:flex">
           <ul className="menu menu-horizontal px-1 font-poppins text-xl">

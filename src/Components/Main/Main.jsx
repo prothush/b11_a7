@@ -2,20 +2,22 @@ import React, { useEffect, useState } from 'react';
 import { MdFavorite } from "react-icons/md";
 import { ToastContainer, toast } from 'react-toastify';
 
+
 const Main = ({products}) => {  
 
    const [bids, setBids]= useState([])
    const [amount, setAmount]= useState(0);
 
    const notify = () => toast("Item added to your favorite lists");
-   const removeNotify = () => toast("Item removed to your favorite lists");
+   const removeNotify = () => toast("Item removed from favorites");
+
 
     const bidHandle= (product)=>{
         setBids([...bids, product])
         const totalAmount= amount + product.currentBidPrice;
         setAmount(totalAmount);
         notify();
-
+        
     };
 
     const isProductBid = (productId) =>{
@@ -27,12 +29,13 @@ const Main = ({products}) => {
         setBids(remainingBids);
         const totalAmount= amount - price;
         setAmount(totalAmount);
-        removeNotify()
-                
+        removeNotify();
+               
     }
 
     return (
         <div className='py-20 bg-[#ECEFF6]'>
+            <ToastContainer />
             <div className='w-9/12 mx-auto'>
                 <h2 className='text-[#0E2954] text-4xl font-[500]'>Active Auctions</h2>
                 <p className='text-xl'>Discover and bid on extraordinary items</p>
@@ -75,8 +78,7 @@ const Main = ({products}) => {
                                 </td>
                                 <td>{product.timeLeft}</td>
                                 <th>
-                                <button onClick={()=>bidHandle(product)} className="btn btn-ghost btn-xs" disabled={isProductBid(product.id)}><MdFavorite size={25} color={isProductBid(product.id)? "gray" : "red"}/></button>
-                                <ToastContainer />
+                                <button onClick={()=>bidHandle(product)} className="btn btn-ghost btn-xs" disabled={isProductBid(product.id)}><MdFavorite size={25} color={isProductBid(product.id)? "red" : "gray"}/></button>
                                 </th>
                             </tr>
                                 )
@@ -87,7 +89,8 @@ const Main = ({products}) => {
                     </div>
                 </div>
                 <div className='bg-white p-5 rounded-2xl w-[40%]'>
-                    <div className='border-b border-[#DCE5F3] text-center mb-5'>
+                    <div className='border-b-2 text-center mb-5 flex justify-center gap-2 items-center'>
+                        <MdFavorite size={30} color='red'/>
                         <h2 className='text-[#0E2954] font-[500] text-4xl'>Favorite Store</h2>
                     </div>
                     {
@@ -95,7 +98,7 @@ const Main = ({products}) => {
                             <>
                             <div className='flex gap-3 border p-4 rounded-2xl m-2'>
                                 <div>
-                                    <img className='w-20' src={bid.image} alt="" />
+                                    <img className='w-20 border rounded-lg p-2' src={bid.image} alt="" />
                                 </div>
                                 <div>
                                     <h2 className='font-bold'>{bid.title}</h2>
@@ -111,25 +114,23 @@ const Main = ({products}) => {
                             
                         )
                     }
-                    <div className={`border-b border-[#DCE5F3] text-center mb-5 ${amount > 0 && "hidden"}`}>
+                    <div className={`text-center mb-5 ${amount > 0 && "hidden"}`}>
                         <h2 className='text-2xl text-center mb-3'>No favorites yet</h2>
                         <p className='text-lg opacity-70'>Click the heart icon on any item to add it to your favorites</p>
                     </div>
 
-                    <div className='flex gap-5 text-2xl'>
+                    <div className='flex justify-between text-2xl border-t-2'>
                         <div>
-                            <h3>Total Amount</h3>
+                            <h3>Total Bids Amount</h3>
                         </div>
                         <div>
-                            <h3>${amount}</h3>
+                            <h3 className='font-[600]'>${amount.toFixed(2)}</h3>
                         </div>
                     </div>
                     
                 </div>
             </div>
             </div>
-            
-            
         </div>
     );
 };

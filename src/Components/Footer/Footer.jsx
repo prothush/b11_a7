@@ -4,7 +4,7 @@ const Footer = () => {
     return (
         <div>
             <div className='text-center py-3 space-y-3'>
-            <a className="btn btn-ghost text-xl"><span className='text-[#003EA4]'>Auction</span><span className='text-[#FFD337]'>Gallery</span></a>
+            <a className="btn btn-ghost text-xl"><h2><span className='text-[#003EA4]'>Auction</span><span className='text-[#FFD337]'>Gallery</span></h2></a>
 
             <ul className="font-sora text-2xl flex gap-5 justify-center">
                 <li><a>Bid.</a></li>

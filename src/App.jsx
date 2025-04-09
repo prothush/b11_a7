@@ -6,7 +6,9 @@ import Header from './Components/Header/Header'
 import Main from './Components/Main/Main'
 
 
+
 function App() {
+
 
 
   const [products, setProducts]= useState([])
@@ -20,11 +22,14 @@ function App() {
 
 
   return (
+    
     <>
       <Header></Header>
       <Banner></Banner>
       <Main products={products}></Main>
       <Footer></Footer>
+
+
     </>
   )
 }
