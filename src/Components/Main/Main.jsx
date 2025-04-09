@@ -37,7 +37,7 @@ const Main = ({products}) => {
         <div className='py-20 bg-[#ECEFF6]'>
             <ToastContainer />
             <div className='w-9/12 mx-auto'>
-                <h2 className='text-[#0E2954] text-4xl font-[500]'>Active Auctions</h2>
+                <h2 className='text-[#0E2954] text-4xl font-[500] mb-3'>Active Auctions</h2>
                 <p className='text-xl'>Discover and bid on extraordinary items</p>
 
                 <div className='flex justify-center gap-5'>
