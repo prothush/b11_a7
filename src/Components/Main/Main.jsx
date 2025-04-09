@@ -88,17 +88,17 @@ const Main = ({products}) => {
                         </table>
                     </div>
                 </div>
-                <div className='bg-white p-5 rounded-2xl w-[40%]'>
-                    <div className='border-b-2 text-center mb-5 flex justify-center gap-2 items-center'>
+                <div className='bg-white p-5 rounded-2xl w-[40%] max-h-fit'>
+                    <div className='border-b border-[#DCE5F3] text-center mb-5 flex justify-center gap-2 items-center py-4'>
                         <MdFavorite size={30} color='red'/>
                         <h2 className='text-[#0E2954] font-[500] text-4xl'>Favorite Store</h2>
                     </div>
                     {
                         bids.map(bid=>
                             <>
-                            <div className='flex gap-3 border p-4 rounded-2xl m-2'>
+                            <div className='flex gap-3 rounded-2xl m-2 border-b border-[#DCE5F3] py-3'>
                                 <div>
-                                    <img className='w-20 border rounded-lg p-2' src={bid.image} alt="" />
+                                    <img className='w-20' src={bid.image} alt="" />
                                 </div>
                                 <div>
                                     <h2 className='font-bold'>{bid.title}</h2>
@@ -114,12 +114,12 @@ const Main = ({products}) => {
                             
                         )
                     }
-                    <div className={`text-center mb-5 ${amount > 0 && "hidden"}`}>
-                        <h2 className='text-2xl text-center mb-3'>No favorites yet</h2>
+                    <div className={`text-center mb-5 border-b border-[#DCE5F3] py-3 ${amount > 0 && "hidden"}`}>
+                        <h2 className='text-2xl text-center mb-3 font-[500]'>No favorites yet</h2>
                         <p className='text-lg opacity-70'>Click the heart icon on any item to add it to your favorites</p>
                     </div>
 
-                    <div className='flex justify-between text-2xl border-t-2'>
+                    <div className='flex justify-between text-2xl'>
                         <div>
                             <h3>Total Bids Amount</h3>
                         </div>
