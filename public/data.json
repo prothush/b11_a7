@@ -1,67 +1,92 @@
-{
-    "auctionItems": [
-      {
-        "id": "1",
-        "title": "Gold-Plated Watch",
-        "description": "A luxurious gold-plated watch with a classic design. Perfect for any occasion, blending elegance and style.",
-        "currentBidPrice": 150.00,
-        "timeLeft": "12h 30m",
-        "bidsCount": 25,
-        "image": "https://example.com/images/gold_plated_watch.jpg"
-      },
-      {
-        "id": "2",
-        "title": "Silver Bracelet",
-        "description": "A stunning silver bracelet with intricate detailing, ideal for adding a touch of sophistication to your outfit.",
-        "currentBidPrice": 75.00,
-        "timeLeft": "8h 15m",
-        "bidsCount": 18,
-        "image": "https://example.com/images/silver_bracelet.jpg"
-      },
-      {
-        "id": "3",
-        "title": "Diamond Earrings",
-        "description": "Elegant diamond earrings that offer a timeless sparkle, perfect for special occasions.",
-        "currentBidPrice": 250.00,
-        "timeLeft": "4h 45m",
-        "bidsCount": 40,
-        "image": "https://example.com/images/diamond_earrings.jpg"
-      },
-      {
-        "id": "4",
-        "title": "Leather Handbag",
-        "description": "A stylish leather handbag, offering both functionality and fashion. High-quality craftsmanship and durability.",
-        "currentBidPrice": 120.00,
-        "timeLeft": "1d 2h",
-        "bidsCount": 30,
-        "image": "https://example.com/images/leather_handbag.jpg"
-      },
-      {
-        "id": "5",
-        "title": "Vintage Sunglasses",
-        "description": "Retro-inspired sunglasses with a unique design, perfect for making a bold fashion statement.",
-        "currentBidPrice": 85.00,
-        "timeLeft": "5h 10m",
-        "bidsCount": 15,
-        "image": "https://example.com/images/vintage_sunglasses.jpg"
-      },
-      {
-        "id": "6",
-        "title": "Gold Chain Necklace",
-        "description": "A classic gold chain necklace with a sleek and elegant look, ideal for both casual and formal settings.",
-        "currentBidPrice": 200.00,
-        "timeLeft": "2d 3h",
-        "bidsCount": 50,
-        "image": "https://example.com/images/gold_chain_necklace.jpg"
-      },
-      {
-        "id": "7",
-        "title": "Pearl Drop Earrings",
-        "description": "Beautiful pearl drop earrings, adding a refined touch of elegance to any outfit.",
-        "currentBidPrice": 110.00,
-        "timeLeft": "6h 20m",
-        "bidsCount": 28,
-        "image": "https://example.com/images/pearl_drop_earrings.jpg"
-      }
-    ]
+[
+  {
+    "id": "1",
+    "title": "Samsung Galaxy S23 - 128GB",
+    "description": "The Samsung Galaxy S23 comes with a 128GB storage capacity, an advanced camera system, and a sleek design. Perfect for anyone looking to upgrade to the latest technology.",
+    "currentBidPrice": 800.00,
+    "timeLeft": "3h 45m",
+    "bidsCount": 10,
+    "image": "https://i.ibb.co.com/MDj3cGs3/Samsung-Galaxy-S23-Lavender-Price-in-Bangladesh.webp"
+  },
+  {
+    "id": "2",
+    "title": "MacBook Pro 13-inch - M2 Chip",
+    "description": "A high-performance MacBook Pro featuring the new M2 chip, 8GB of RAM, and 512GB SSD storage. Ideal for professionals and creatives who need a powerful and portable laptop.",
+    "currentBidPrice": 1500.00,
+    "timeLeft": "1d 2h",
+    "bidsCount": 25,
+    "image": "https://i.ibb.co.com/d0RnTRzN/Apple-Mac-Book-Pro-M2-Chip-Price-in-Bangladesh-2022-MC-Solution-BD-scaled-600x726.webp"
+  },
+  {
+    "id": "3",
+    "title": "Mountain Bike - 21-Speed",
+    "description": "A rugged 21-speed mountain bike designed for off-road adventures. Featuring durable tires, a lightweight frame, and great suspension for a smooth ride through rough terrain.",
+    "currentBidPrice": 350.00,
+    "timeLeft": "6h 20m",
+    "bidsCount": 15,
+    "image": "https://example.com/images/mountain_bike.jpg"
+  },
+  {
+    "id": "4",
+    "title": "Queen Size Bed Frame with Mattress",
+    "description": "A high-quality queen-size bed frame made from solid wood, paired with a comfortable memory foam mattress. Perfect for upgrading your bedroom and ensuring a good night’s sleep.",
+    "currentBidPrice": 600.00,
+    "timeLeft": "2d 4h",
+    "bidsCount": 18,
+    "image": "https://i.ibb.co.com/RpSGkRr8/download.jpg"
+  },
+  {
+    "id": "5",
+    "title": "Wooden Dining Table - 6 Seater",
+    "description": "A beautiful handcrafted wooden dining table, perfect for hosting family dinners and gatherings. Seats up to 6 people comfortably, and its timeless design fits any home decor.",
+    "currentBidPrice": 450.00,
+    "timeLeft": "3d 12h",
+    "bidsCount": 20,
+    "image": "https://i.ibb.co.com/8ntPytWQ/91s-Gu-Tq-HYPL.jpg"
+  },
+  {
+    "id": "6",
+    "title": "Apple Watch Series 8 - 40mm",
+    "description": "Apple Watch Series 8 with a 40mm display, featuring advanced fitness tracking, heart rate monitoring, and all-day battery life. Great for anyone looking to enhance their health and productivity.",
+    "currentBidPrice": 350.00,
+    "timeLeft": "12h 55m",
+    "bidsCount": 32,
+    "image": "https://i.ibb.co.com/cK3nYB91/images.jpg"
+  },
+  {
+    "id": "7",
+    "title": "Ergonomic Office Desk Chair",
+    "description": "A comfortable ergonomic desk chair with adjustable height, lumbar support, and breathable mesh back. Ideal for long hours of work or study.",
+    "currentBidPrice": 200.00,
+    "timeLeft": "2d 10h",
+    "bidsCount": 22,
+    "image": "https://i.ibb.co.com/m58CRn6r/ergonomic-chair-black-color-front-view.webp"
+  },
+  {
+    "id": "8",
+    "title": "Nespresso Vertuo Coffee Machine",
+    "description": "A Nespresso Vertuo coffee machine that brews a variety of coffee styles with the press of a button. Includes a milk frother for lattes and cappuccinos.",
+    "currentBidPrice": 180.00,
+    "timeLeft": "1d 6h",
+    "bidsCount": 8,
+    "image": "https://i.ibb.co.com/tTnQGZwt/download-1.jpg"
+  },
+  {
+    "id": "9",
+    "title": "LG French Door Refrigerator - 27 Cu Ft",
+    "description": "A spacious LG French door refrigerator with 27 cubic feet of storage, featuring energy-efficient cooling, adjustable shelves, and a sleek modern design.",
+    "currentBidPrice": 1200.00,
+    "timeLeft": "4d 3h",
+    "bidsCount": 14,
+    "image": "https://i.ibb.co.com/ccRnGFNP/images-1.jpg"
+  },
+  {
+    "id": "10",
+    "title": "Samsung 55-inch 4K UHD Smart TV",
+    "description": "A 55-inch Samsung 4K UHD Smart TV with built-in streaming apps and exceptional picture quality. Perfect for home entertainment and movie nights.",
+    "currentBidPrice": 600.00,
+    "timeLeft": "1d 14h",
+    "bidsCount": 40,
+    "image": "https://i.ibb.co.com/Jwz3FB4n/50du7700-01-500x500.webp"
   }
+]

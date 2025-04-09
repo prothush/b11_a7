@@ -1,6 +1,18 @@
-import React from 'react';
+import React, { useState } from 'react';
+import { MdFavorite } from "react-icons/md";
 
-const Main = () => {
+const Main = ({products}) => {  
+
+   const [bids, setBids]= useState([])
+   const [amount, setAmount]= useState(0);
+
+    const bidHandle= (product)=>{
+        setBids([...bids, product])
+        const totalAmount= amount + product.currentBidPrice;
+        setAmount(totalAmount);
+
+    };
+
     return (
         <div className='py-20 bg-[#ECEFF6]'>
             <div className='w-9/12 mx-auto'>
@@ -22,32 +34,35 @@ const Main = () => {
                             </thead>
                             <tbody>
                             {/* row 1 */}
-                            <tr>
+
+                            {
+                                products.map(product=>
+                                <tr>
                                 <td>
                                 <div className="flex items-center gap-3">
                                     <div className="avatar">
                                     <div className="mask mask-squircle h-12 w-12">
                                         <img
-                                        src="https://img.daisyui.com/images/profile/demo/2@94.webp"
+                                        src={product.image}
                                         alt="Avatar Tailwind CSS Component" />
                                     </div>
                                     </div>
                                     <div>
-                                    <div className="font-bold">Hart Hagerty</div>
-                                    <div className="text-sm opacity-50">United States</div>
+                                    <div className="font-bold">{product.title}</div>
                                     </div>
                                 </div>
                                 </td>
                                 <td>
-                                Zemlak, Daniel and Leannon
-                                <br />
-                                <span className="badge badge-ghost badge-sm">Desktop Support Technician</span>
+                                    {product.currentBidPrice} 
                                 </td>
-                                <td>Purple</td>
+                                <td>{product.timeLeft}</td>
                                 <th>
-                                <button className="btn btn-ghost btn-xs">details</button>
+                                <button onClick={()=>bidHandle(product)} className="btn btn-ghost btn-xs"><MdFavorite size={25} color='red'/></button>
                                 </th>
                             </tr>
+                                )
+                            }
+                            
                             </tbody>
                         </table>
                     </div>
@@ -56,18 +71,38 @@ const Main = () => {
                     <div className='border-b border-[#DCE5F3] text-center mb-5'>
                         <h2 className='text-[#0E2954] font-[500] text-4xl'>Favorite Store</h2>
                     </div>
-                    <div className='border-b border-[#DCE5F3] text-center mb-5'>
+                    {
+                        bids.map(bid=>
+                            <>
+                            <div className='flex gap-3 border p-4 rounded-2xl m-2'>
+                                <div>
+                                    <img className='w-20' src={bid.image} alt="" />
+                                </div>
+                                <div>
+                                    <h2 className='font-bold'>{bid.title}</h2>
+                                    <p>${bid.currentBidPrice}</p>
+                                    <p>Bids: {bid.bidsCount}</p>
+                                </div>
+                            </div>
+
+                            </>
+                            
+                        )
+                    }
+                    <div className={`border-b border-[#DCE5F3] text-center mb-5 ${amount > 0 && "hidden"}`}>
                         <h2 className='text-2xl text-center mb-3'>No favorites yet</h2>
                         <p className='text-lg opacity-70'>Click the heart icon on any item to add it to your favorites</p>
                     </div>
+
                     <div className='flex gap-5 text-2xl'>
                         <div>
-                            <h3>Total bids Amount</h3>
+                            <h3>Total Amount</h3>
                         </div>
                         <div>
-                            <h3>$000000</h3>
+                            <h3>${amount}</h3>
                         </div>
                     </div>
+                    
                 </div>
             </div>
             </div>
